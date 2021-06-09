@@ -7,23 +7,59 @@ source tree: 这个工具界面比较友好。建议对git不太熟悉的小伙�
 
 1	第一步，Fork项目
 在本项目Github页面，点击右上角Fork按钮
- 
+
+![image](https://user-images.githubusercontent.com/22126740/121299802-890ae700-c928-11eb-9556-2740e53cc7bb.png)
+
 Fork之后，可以在你的git仓库看到这个项目，地址: https://github.com/{你的账号}/jynew
- 
+
+![image](https://user-images.githubusercontent.com/22126740/121299896-a3dd5b80-c928-11eb-9376-86e15d89946d.png)
 
 2	第二步，pull代码到本地
 打开SourceTree, 点击仓库，选择Clone。
 源路径/URL填入本项目git仓库地址(这里使用git协议，专门用于拉取代码)：git://github.com/jynew/jynew 
 目标路径填入本地用于同步代码的路径
- 其他选项默认即可，然后点击克隆，等待拉取代码完成
+
+![image](https://user-images.githubusercontent.com/22126740/121299907-a8097900-c928-11eb-9c1e-d41e9c81b192.png)
+
+其他选项默认即可，然后点击克隆，等待拉取代码完成
+
+![image](https://user-images.githubusercontent.com/22126740/121299957-b9528580-c928-11eb-89ee-02d941f02318.png)
  
 2.1	代码同步完后，点击sourceTree仓库菜单->仓库设置
  
 在仓库设置页面，点击添加：
- 
+
+![image](https://user-images.githubusercontent.com/22126740/121300024-d9824480-c928-11eb-886e-ee8dd062f751.png)
+
 添加远端仓库页面，勾选默认远端，URL/路径输入你的git仓库地址（这里使用https）：https://github.com/{你的git账号}/jynew
- 
+
+![image](https://user-images.githubusercontent.com/22126740/121300038-ddae6200-c928-11eb-8c09-27f1678c24d5.png)
+
 然后点击确定即可完成远端仓库的配置，这个远端仓库是用于push修改的。
+2.2	配置ssh
+点击sourceTree右上角的命令行模式，打开git窗口
+ 
+![image](https://user-images.githubusercontent.com/22126740/121300210-1e0de000-c929-11eb-95a6-cb579e0a5bf6.png)
+
+在弹出的终端输入ssh-keygen -t rsa并回车。输入保存的文件名（自定义）。然后一直回车即可。
+ 
+![image](https://user-images.githubusercontent.com/22126740/121300251-29f9a200-c929-11eb-8419-df8fb32b99fb.png)
+
+在你本地项目路径下可以找你的公钥文件, 如上图的是d:/jynew/test.pub
+用文件编辑器可以打开文件，查看内容应该如下，开头是ssh-rsa：
+
+
+把上述文本内容拷贝，粘贴到你的git仓库设置里。具体操作如下：
+打开你git仓库主页，点击右上角图标，选择Settings
+ 
+在setting页面，依次点击左侧SSH and GPG key->New SSH Key
+ 
+Title自定义，key里面粘贴刚刚复制的.pub的内容
+ 
+回到sourceTree，点击工具->选项
+ 
+在选项页面，SSH密钥选择刚刚生成.pub密钥文件。确定即可
+ 
 
 3	第三步，参考 使项目跑起来。本地进行修改
 
@@ -44,7 +80,7 @@ Fork之后，可以在你的git仓库看到这个项目，地址: https://github
 如果没有冲突，远端代码就可以顺利合并到本地
  合并之后可以看到两条工作合并成一条
  
-5.1	处理冲突
+5.1	处理冲突（待添加）
 
 6	Push代码并创建pull request
 在成功拉取远端代码到本地之后，在sourceTree的菜单仓库->创建拉取请求 push代码并创建pull request
@@ -59,3 +95,21 @@ Fork之后，可以在你的git仓库看到这个项目，地址: https://github
 在你的git仓库里，点击New pull request即可。
  
 顺利创建pull request之后，需要等管理员审核修改没问题，你的pull request才会被接受，并且你的修改正式合进去本项目。如果修改有冲突或者其他异常，一般pull request会被拒绝。
+ 
+
+附：SourceTree&Git部分名词解释
+克隆(clone)：从远程仓库URL加载创建一个与远程仓库一样的本地仓库
+提交(commit)：将暂存文件上传到本地仓库（我们在Finder中对本地仓库做修改后一般都得先提交一次，再推送）
+检出(checkout)：切换不同分支
+添加（add）：添加文件到缓存区
+移除（remove）：移除文件至缓存区
+暂存(git stash)：保存工作现场
+重置(reset)：回到最近添加(add)/提交(commit)状态
+合并(merge)：将多个同名文件合并为一个文件，该文件包含多个同名文件的所有内容，相同内容抵消
+抓取(fetch)：从远程仓库获取信息并同步至本地仓库
+拉取(pull)：从远程仓库获取信息并同步至本地仓库，并且自动执行合并（merge）操作，即 pull=fetch+merge
+推送(push)：将本地仓库同步至远程仓库，一般推送（push）前先拉取（pull）一次，确保一致
+分支(branch)：创建/修改/删除分枝
+标签(tag):给项目增添标签
+工作流(Git Flow):团队工作时，每个人创建属于自己的分枝（branch），确定无误后提交到master分枝
+终端(terminal):可以输入git命令行
