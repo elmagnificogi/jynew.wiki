@@ -1,1 +1,48 @@
-TODO
+我们使用github来进行版本管理和社区协同开发，你可以按照以下步骤来搭建你的开发环境，并向服务器提交你的开发成果：
+
+## 1、注册github
+
+* 你需要一个github账号来“说明”你的身份，使用浏览器（建议使用Chrome）访问注册地址：https://github.com/
+* 你可能会需要一个“科学上网”的软件来保证你与github连接的稳定，这里我推荐使用[Clash](https://loukky.com/archives/1337)
+
+
+## 2、将项目fork到你的仓库里(Fork)
+
+需要参与项目贡献，你首先需要将本项目“镜像”到你的私人仓库中。
+
+* 访问www.github.com/jynew/jynew ，按下图所示点击
+
+![image](https://user-images.githubusercontent.com/7448857/122948050-319b5b00-d3ad-11eb-9856-594438131c4f.png)
+
+* 稍等片刻后，你会在你的github中看到本项目
+
+![image](https://user-images.githubusercontent.com/7448857/122948760-bc7c5580-d3ad-11eb-9333-4ed70021c87b.png)
+
+> 注意：fork操作相当于在你自己的代码仓库中生成了jynew的一份备份，你有自己这个项目的全部操作权限。但如果需要与本项目同步，你需要定时同步本项目最新的代码和版本，下面会说到。你可以理解一下fork的概念:[Fork a repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo)
+
+## 3、下载项目(Clone)
+
+* 推荐新手使用github提供的可视化客户端[Github Desktop](https://desktop.github.com/)
+* 在刚才fork的项目上，点击code - Open With Github Desktop
+![image](https://user-images.githubusercontent.com/7448857/122951043-8c35b680-d3af-11eb-9952-40926ba54ae9.png)
+
+* 填上你本地存储的目录，然后开始漫长的等待吧~（项目比较大，请耐心）
+
+![image](https://user-images.githubusercontent.com/7448857/122951262-bbe4be80-d3af-11eb-82e6-8c95eaef8e01.png)
+
+* 等这个读条完，就正式下载完毕了！
+
+![image](https://user-images.githubusercontent.com/7448857/122951445-de76d780-d3af-11eb-86df-60db9133cd01.png)
+
+## 4、拉取本项目的更新(Pull/Fetch)
+
+你可以通过下面操作来将原始库（jynew/jynew）同步到你fork的仓库（你的id/jynew）。
+
+> 建议每次开始“玩弄”本工程的时候，都与最新代码同步。不管您是否打算向本项目提交贡献，都可以保持实时同步最新版本以修复BUG、添加内容等。
+
+TODO...
+
+
+## 5、向原始项目提交你的修改(Pull Request)
+
+TODO...
