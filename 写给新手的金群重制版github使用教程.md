@@ -70,3 +70,6 @@
 ![image](https://user-images.githubusercontent.com/7448857/122963616-061e6d80-d3b9-11eb-89f9-a4572f5965ae.png)
 
 * 在弹出的网页上勾选提交的内容，填写提交信息，之后等待本项目管理员审核完毕后即可合并入游戏主干代码。
+![image](https://user-images.githubusercontent.com/7448857/122964353-c015d980-d3b9-11eb-81f9-e036f0050375.png)
+
+![)C%TEJH(8ATZRSC)TARH449](https://user-images.githubusercontent.com/7448857/122964416-d459d680-d3b9-11eb-968f-1949891746f7.png)
