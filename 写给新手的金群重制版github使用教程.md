@@ -39,7 +39,7 @@
 
 ![image](https://user-images.githubusercontent.com/7448857/122951445-de76d780-d3af-11eb-86df-60db9133cd01.png)
 
-## 4、拉取本项目的更新(Pull/Fetch)
+## 4、更新同步项目(Pull/Fetch)
 
 你可以通过下面操作来将原始库（jynew/jynew）同步到你fork的仓库（你的id/jynew）。
 
@@ -48,6 +48,6 @@
 TODO...
 
 
-## 5、向原始项目提交你的修改(Pull Request)
+## 5、向项目提交你的修改(Pull Request)
 
 TODO...
