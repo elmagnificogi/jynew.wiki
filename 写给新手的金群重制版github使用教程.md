@@ -76,4 +76,5 @@
 
 ## 6、解决冲突
 
-有时候你会遇到本地版本与更新版本之间有冲突而报错，这里有一个视频教你如何解决：[Github desktop解决冲突](https://www.youtube.com/watch?v=MIVW0sijSjY)
+有时候你会遇到本地版本与更新版本之间有冲突而报错，这里有一个视频教你如何解决：<br>
+[How to resolve a Merge Conflict in GitHub Desktop](https://www.youtube.com/watch?v=MIVW0sijSjY)
