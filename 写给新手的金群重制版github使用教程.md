@@ -4,7 +4,9 @@
 ## 1、注册github
 
 * 你需要一个github账号来“说明”你的身份，使用浏览器（建议使用Chrome）访问注册地址：https://github.com/
-* 你可能会需要一个“科学上网”的软件来保证你与github连接的稳定，这里我推荐使用[Clash](https://loukky.com/archives/1337)
+* 你可能会需要一个“科学上网”的软件来保证你与github连接的稳定，这里我推荐使用[Clash](https://github.com/Fndroid/clash_for_windows_pkg/releases)
+
+> 网友提供的[Clash使用教程](https://loukky.com/archives/1337)
 
 
 ## 2、将项目fork到你的仓库里(Fork)
