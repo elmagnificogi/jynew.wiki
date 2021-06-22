@@ -39,6 +39,8 @@
 
 ![image](https://user-images.githubusercontent.com/7448857/122951445-de76d780-d3af-11eb-86df-60db9133cd01.png)
 
+* 正常下载完毕后，你就可以从unity载入项目启动了！详情可参考[准备开始](https://github.com/jynew/jynew/wiki/1.1%E5%87%86%E5%A4%87%E5%BC%80%E5%A7%8B)
+
 ## 4、更新同步项目(Pull/Fetch)
 
 你可以通过下面操作来将原始库（jynew/jynew）同步到你fork的仓库（你的id/jynew）。
