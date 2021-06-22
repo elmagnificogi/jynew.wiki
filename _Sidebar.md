@@ -1,3 +1,3 @@
-* [文档汇总](https://github.com/jynew/jynew/wiki)
+* [项目开发文档](https://github.com/jynew/jynew/wiki)
 * [视频教程汇总](https://github.com/jynew/jynew/wiki/%E9%87%91%E5%BA%B8%E7%BE%A4%E4%BE%A0%E4%BC%A03d%E9%87%8D%E5%88%B6%E7%89%88%E8%A7%86%E9%A2%91%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B)
 * [社区贡献指南](https://github.com/jynew/jynew/blob/main/CONTRIBUTING.md)
