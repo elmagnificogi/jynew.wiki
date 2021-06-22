@@ -47,9 +47,26 @@
 
 > 建议每次开始“玩弄”本工程的时候，都与最新代码同步。不管您是否打算向本项目提交贡献，都可以保持实时同步最新版本以修复BUG、添加内容等。
 
-TODO...
+* 将远端源库（jynew/jynew）同步到本地文件夹
+![image](https://user-images.githubusercontent.com/7448857/122962596-28fc5200-d3b8-11eb-8639-022d62cde100.png)
+![image](https://user-images.githubusercontent.com/7448857/122962227-c5722480-d3b7-11eb-914a-b1b294d873c7.png)
+![image](https://user-images.githubusercontent.com/7448857/122962312-df136c00-d3b7-11eb-8ba7-ef7375d828b1.png)
 
+* 将本地文件夹上传到fork的仓库（你的id/jynew）
+![image](https://user-images.githubusercontent.com/7448857/122962525-16821880-d3b8-11eb-8e23-bc870f4cd789.png)
 
 ## 5、向项目提交你的修改(Pull Request)
 
-TODO...
+* 修改本地文件后，可以在Github Desktop中看到相关修改
+![image](https://user-images.githubusercontent.com/7448857/122963151-9b6d3200-d3b8-11eb-8d2a-141ba9f5bb2b.png)
+
+* 勾选你要提交的文件，点击Commit to main
+![image](https://user-images.githubusercontent.com/7448857/122963286-b50e7980-d3b8-11eb-83e7-1495ab67acbd.png)
+
+* 推送到远端仓库（你的id/jynew）
+![image](https://user-images.githubusercontent.com/7448857/122963395-ceafc100-d3b8-11eb-8eb8-39cfbffdbc8f.png)
+
+* 创建pull request
+![image](https://user-images.githubusercontent.com/7448857/122963616-061e6d80-d3b9-11eb-89f9-a4572f5965ae.png)
+
+* 在弹出的网页上勾选提交的内容，填写提交信息，之后等待本项目管理员审核完毕后即可合并入游戏主干代码。
