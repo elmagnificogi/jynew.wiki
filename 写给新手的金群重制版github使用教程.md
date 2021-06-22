@@ -73,3 +73,7 @@
 ![image](https://user-images.githubusercontent.com/7448857/122964353-c015d980-d3b9-11eb-81f9-e036f0050375.png)
 
 ![)C%TEJH(8ATZRSC)TARH449](https://user-images.githubusercontent.com/7448857/122964416-d459d680-d3b9-11eb-968f-1949891746f7.png)
+
+## 6、解决冲突
+
+有时候你会遇到本地版本与更新版本之间有冲突而报错，这里有一个视频教你如何解决：[Github desktop解决冲突](https://www.youtube.com/watch?v=MIVW0sijSjY)
