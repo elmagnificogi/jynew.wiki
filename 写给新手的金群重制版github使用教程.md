@@ -24,6 +24,8 @@
 ## 3、下载项目(Clone)
 
 * 推荐新手使用github提供的可视化客户端[Github Desktop](https://desktop.github.com/)
+> 有兴趣的话，你可以详细阅读github desktop自身提供的完备[使用手册](https://docs.github.com/en/desktop)
+
 * 在刚才fork的项目上，点击code - Open With Github Desktop
 ![image](https://user-images.githubusercontent.com/7448857/122951043-8c35b680-d3af-11eb-9952-40926ba54ae9.png)
 
