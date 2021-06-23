@@ -4,5 +4,7 @@ HSFramework是[汉家松鼠工作室](https://www.hanjiasongshu.com)开发的一
 
 请勿用于本项目外任何其他用途。
 
+如果你对它有兴趣，可以联系邮箱地址： hanjiasongshu@163.com
+
 
 
