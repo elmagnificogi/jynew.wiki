@@ -15,7 +15,7 @@
 
 ### 程序篇
 * [3.1项目代码总览](https://github.com/jynew/jynew/wiki/3.1%E9%A1%B9%E7%9B%AE%E4%BB%A3%E7%A0%81%E6%80%BB%E8%A7%88)
-* 3.2资源加载管理机制(TODO)
+* [3.2资源加载管理机制](https://github.com/jynew/jynew/wiki/3.2%E8%B5%84%E6%BA%90%E5%8A%A0%E8%BD%BD%E7%AE%A1%E7%90%86%E6%9C%BA%E5%88%B6)
 * 3.3配置表加载和读取（TODO）
 * 3.4存档数据结构（TODO）
 * 3.5Lua虚拟机（TODO）
