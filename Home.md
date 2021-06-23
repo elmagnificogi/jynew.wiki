@@ -17,7 +17,7 @@
 * [3.1项目代码总览](https://github.com/jynew/jynew/wiki/3.1%E9%A1%B9%E7%9B%AE%E4%BB%A3%E7%A0%81%E6%80%BB%E8%A7%88)
 * [3.2资源加载管理机制](https://github.com/jynew/jynew/wiki/3.2%E8%B5%84%E6%BA%90%E5%8A%A0%E8%BD%BD%E7%AE%A1%E7%90%86%E6%9C%BA%E5%88%B6)
 * [3.3配置表加载和读取](https://github.com/jynew/jynew/wiki/3.3%E9%85%8D%E7%BD%AE%E8%A1%A8%E5%8A%A0%E8%BD%BD%E5%92%8C%E8%AF%BB%E5%8F%96)
-* 3.4存档数据结构（TODO）
+* [3.4存档数据结构](https://github.com/jynew/jynew/wiki/3.4%E5%AD%98%E6%A1%A3%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
 * 3.5Lua虚拟机（TODO）
 * 3.6地图流程说明（TODO）
 * 3.7战斗流程说明（TODO）
