@@ -21,7 +21,7 @@
 * [3.3配置表加载和读取](https://github.com/jynew/jynew/wiki/3.3%E9%85%8D%E7%BD%AE%E8%A1%A8%E5%8A%A0%E8%BD%BD%E5%92%8C%E8%AF%BB%E5%8F%96)
 * [3.4存档数据结构](https://github.com/jynew/jynew/wiki/3.4%E5%AD%98%E6%A1%A3%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
 * [3.5Lua虚拟机](https://github.com/jynew/jynew/wiki/3.5Lua%E8%99%9A%E6%8B%9F%E6%9C%BA)
-* 3.6地图流程说明（TODO）
+* [3.6地图流程说明](https://github.com/jynew/jynew/wiki/3.6%E5%9C%B0%E5%9B%BE%E6%B5%81%E7%A8%8B%E8%AF%B4%E6%98%8E)
 * 3.7战斗流程说明（TODO）
 
 ### 艺术和资产篇
