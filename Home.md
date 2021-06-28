@@ -2,7 +2,7 @@
 * [1.1准备开始](https://github.com/jynew/jynew/wiki/1.1%E5%87%86%E5%A4%87%E5%BC%80%E5%A7%8B)
   * [1.1.1配置表机制简介](https://github.com/jynew/jynew/wiki/1.1.1%E9%85%8D%E7%BD%AE%E8%A1%A8%E6%9C%BA%E5%88%B6%E7%AE%80%E4%BB%8B)
 * [1.2游戏运行机制](https://github.com/jynew/jynew/wiki/1.2%E6%B8%B8%E6%88%8F%E8%BF%90%E8%A1%8C%E6%9C%BA%E5%88%B6)
-* [1.3事件触发器](https://github.com/jynew/jynew/wiki/1.3%E4%BA%8B%E4%BB%B6%E8%A7%A6%E5%8F%91%E5%99%A8)
+* [1.3事件触发器](https://github.com/jynew/jynew/wiki/%E4%BA%8B%E4%BB%B6%E8%A7%A6%E5%8F%91%E5%99%A8)
 * 1.4游戏事件脚本
   * [1.4.1Lua脚本](https://github.com/jynew/jynew/wiki/1.4Lua%E8%84%9A%E6%9C%AC)
   * 1.4.2蓝图脚本
